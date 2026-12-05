@@ -163,7 +163,7 @@ The table in `AGENTS.md` §3 is the one list.
 
 ### 8.1 New machine
 1. Install Bun 1.4.5 (https://bun.sh), then OMP: `bun install -g @oh-my-pi/pi-coding-agent@19.4.3`. Sign in and pick your models (`omp`, then `/model`).
-2. `git clone https://github.com/nabil-nsty/hi-quality-kit`, then in it run `bun install --frozen-lockfile` and `bun scripts/install.ts`. The installer adds the marketplace, installs every pinned plugin, caveman, codebase-memory-mcp (checksum checked) and gitleaks, writes the MCP servers and turns on the advisor and autolearn.
+2. `git clone https://github.com/nzkbuild/hi-quality-kit`, then in it run `bun install --frozen-lockfile` and `bun scripts/install.ts`. The installer adds the marketplace, installs every pinned plugin, caveman, codebase-memory-mcp (checksum checked) and gitleaks, writes the MCP servers and turns on the advisor and autolearn.
 3. `bun scripts/doctor.ts`: every line `ok`.
 4. Start `omp` once and run any Doop and Mobbin tool to sign in.
 

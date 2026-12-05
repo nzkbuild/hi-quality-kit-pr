@@ -5,14 +5,14 @@ The method we use to build software with OMP (oh-my-pi) agents, at high quality 
 ## Point your agent here
 Tell your OMP agent:
 
-> Read https://github.com/nabil-nsty/hi-quality-kit `AGENTS.md` and follow it exactly.
+> Read https://github.com/nzkbuild/hi-quality-kit `AGENTS.md` and follow it exactly.
 
 The agent checks the harness, installs or verifies the kit, and follows `METHOD.md`.
 
 ## Set up a machine
 ```sh
 bun install -g @oh-my-pi/pi-coding-agent@19.4.3   # needs Bun 1.4.5
-git clone https://github.com/nabil-nsty/hi-quality-kit
+git clone https://github.com/nzkbuild/hi-quality-kit
 cd hi-quality-kit
 bun install --frozen-lockfile   # the scripts' own dependency (zod), pinned in bun.lock
 bun scripts/install.ts    # pinned plugins, caveman, codebase-memory-mcp, gitleaks, MCP servers, settings
@@ -37,7 +37,7 @@ gh repo edit --default-branch staging
 ### 2. Write down what you're building
 Start `omp` in the repo and say:
 
-> Read https://github.com/nabil-nsty/hi-quality-kit `AGENTS.md` and follow it. New project: run `product-spec`.
+> Read https://github.com/nzkbuild/hi-quality-kit `AGENTS.md` and follow it. New project: run `product-spec`.
 
 The agent copies the kit's doc templates (`~/hi-quality-kit/templates/docs/` and `templates/CLAUDE.md`, `templates/AGENTS.md`) into the repo, interviews you, and fills them in. Answer its questions; when it offers a choice, it preselects its recommendation. Then ask it to run `grilling` on the plan and `domain-modeling` on the words. No code yet.
 

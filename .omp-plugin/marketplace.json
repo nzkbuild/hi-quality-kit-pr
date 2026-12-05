@@ -1,6 +1,6 @@
 {
 	"name": "hi-quality-kit",
-	"owner": { "name": "nabil-nsty", "url": "https://github.com/nabil-nsty" },
+	"owner": { "name": "nzkbuild", "url": "https://github.com/nzkbuild" },
 	"metadata": {
 		"description": "Every OMP plugin the hi-quality-kit method uses, each pinned to an exact commit.",
 		"version": "1.0.0"

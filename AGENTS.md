@@ -4,7 +4,7 @@ You are an OMP (oh-my-pi) agent. This repo is the method for building software a
 
 ## 0. Harness check (first thing, every session)
 1. Run `omp --version`. It must print `omp/19.4.3` or later. If it fails, stop: this kit works only in OMP; another harness lacks the skills, hooks and MCP servers below.
-2. The kit lives at `~/hi-quality-kit` (call it `<kit>`). If that folder is missing, run `git clone https://github.com/nabil-nsty/hi-quality-kit ~/hi-quality-kit`; if it exists, run `git -C ~/hi-quality-kit pull --ff-only`.
+2. The kit lives at `~/hi-quality-kit` (call it `<kit>`). If that folder is missing, run `git clone https://github.com/nzkbuild/hi-quality-kit ~/hi-quality-kit`; if it exists, run `git -C ~/hi-quality-kit pull --ff-only`.
 3. In `<kit>`, run `bun install --frozen-lockfile`, then `bun scripts/doctor.ts`. Every line must say `ok`. If one fails, ask the owner before running `bun scripts/install.ts --yes` (it replaces same-named plugins from other marketplaces with the kit's pinned copies), then run the doctor again. Report anything still failing; do not work around it.
 
 ## 1. Which job you are doing

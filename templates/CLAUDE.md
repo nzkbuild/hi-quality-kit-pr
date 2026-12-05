@@ -1,6 +1,6 @@
 # <product>: agent rules
 
-This project follows hi-quality-kit (https://github.com/nabil-nsty/hi-quality-kit). Read its `AGENTS.md` and `METHOD.md` first; they win over anything here that contradicts them.
+This project follows hi-quality-kit (https://github.com/nzkbuild/hi-quality-kit). Read its `AGENTS.md` and `METHOD.md` first; they win over anything here that contradicts them.
 
 Read before any work, in this order:
 1. `docs/PRD.md`: scope. Anything not in it is scope creep: stop and ask.
